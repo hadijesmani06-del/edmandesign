@@ -1,0 +1,6 @@
+{
+  "name": "استودیو ویرا | پورتفولیو طراحی گرافیک و ثبت سفارش",
+  "description": "پورتفولیوی تخصصی طراحی گرافیک، هویت بصری، گرافیک شبکه‌های اجتماعی، بسته‌بندی و سامانه ثبت سفارش آنلاین استودیو ویرا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

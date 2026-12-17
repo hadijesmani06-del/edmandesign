@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Entezar B4';
+  src: url('/fonts/EntezarB4.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --sand: #FBF7F4;
+    --sand-card: #FDFBF9;
+    --sand-muted: #F3ECE7;
+    --ink: #27286A;
+    --ink-hover: #1D1E54;
+    --ink-soft: rgba(39, 40, 106, 0.76);
+    --ink-muted: rgba(39, 40, 106, 0.56);
+    --ink-line: rgba(39, 40, 106, 0.14);
+    --aqua: #D5D7F8;
+    --ring: 64px;
+  }
+
+  html {
+    font-family: 'Vazirmatn', 'Rubik', system-ui, -apple-system, sans-serif;
+    background-color: var(--sand);
+    color: var(--ink);
+    scroll-padding-top: 6.5rem;
+    font-feature-settings: "ss01" on;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--sand);
+    color: var(--ink);
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Entezar B4', 'Vazirmatn', sans-serif;
+    text-wrap: balance;
+    line-height: 1.38;
+  }
+
+  h1 {
+    line-height: 1.18;
+  }
+
+  button, a, input, select, textarea {
+    font-family: inherit;
+  }
+}
+
+/* Fine ultra-light nude paper grain tile (220x220 fractalNoise) */
+.paper-grain {
+  background-color: var(--sand);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 .15 0 0 0 0 .16 0 0 0 0 .42 0 0 0 .045 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+}
+
+.font-mono-abyssal {
+  font-family: 'Fira Mono', 'Vazirmatn', monospace;
+}
+
+.font-display-latin {
+  font-family: 'Bebas Neue', 'Rubik', sans-serif;
+}
+
+/* Editorial paper surface on ultra-light nude canvas */
+.editorial-card {
+  background: rgba(255, 253, 251, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(39, 40, 106, 0.14);
+}
+
+/* Deep royal indigo (#27286A) ink surface */
+.ink-panel {
+  background-color: var(--ink);
+  color: var(--sand);
+  border: 1px solid rgba(213, 215, 248, 0.24);
+}
+
+/* Extruded 3D headline styling in #27286A indigo & #FBF7F4 nude fill */
+.abyssal-extrude {
+  color: var(--sand);
+  -webkit-text-stroke: 0.065em var(--ink);
+  paint-order: stroke fill;
+  text-shadow:
+    -0.0028em 0.0088em 0 var(--ink), -0.0328em 0.0088em 0 var(--ink), 0.0272em 0.0188em 0 var(--ink),
+    -0.0056em 0.0176em 0 var(--ink), -0.0356em 0.0176em 0 var(--ink), 0.0244em 0.0276em 0 var(--ink),
+    -0.0084em 0.0264em 0 var(--ink), -0.0384em 0.0264em 0 var(--ink), 0.0216em 0.0364em 0 var(--ink),
+    -0.0112em 0.0352em 0 var(--ink), -0.0412em 0.0352em 0 var(--ink), 0.0188em 0.0452em 0 var(--ink),
+    -0.0140em 0.0440em 0 var(--ink), -0.0440em 0.0440em 0 var(--ink), 0.0160em 0.0540em 0 var(--ink),
+    -0.0168em 0.0528em 0 var(--ink), -0.0468em 0.0528em 0 var(--ink), 0.0132em 0.0628em 0 var(--ink),
+    -0.0196em 0.0616em 0 var(--ink), -0.0496em 0.0616em 0 var(--ink), 0.0104em 0.0716em 0 var(--ink),
+    -0.0224em 0.0704em 0 var(--ink), -0.0524em 0.0704em 0 var(--ink), 0.0076em 0.0804em 0 var(--ink),
+    -0.0252em 0.0792em 0 var(--ink), -0.0552em 0.0792em 0 var(--ink), 0.0048em 0.0892em 0 var(--ink),
+    -0.0280em 0.0880em 0 var(--ink), -0.0580em 0.0880em 0 var(--ink), 0.0020em 0.0980em 0 var(--ink),
+    -0.0308em 0.0968em 0 var(--ink), -0.0608em 0.0968em 0 var(--ink), -0.0008em 0.1068em 0 var(--ink),
+    -0.0336em 0.1056em 0 var(--ink), -0.0636em 0.1056em 0 var(--ink), -0.0036em 0.1156em 0 var(--ink),
+    -0.0364em 0.1144em 0 var(--ink), -0.0664em 0.1144em 0 var(--ink), -0.0064em 0.1244em 0 var(--ink),
+    -0.0392em 0.1232em 0 var(--ink), -0.0692em 0.1232em 0 var(--ink), -0.0092em 0.1332em 0 var(--ink),
+    -0.0420em 0.1320em 0 var(--ink), -0.0720em 0.1320em 0 var(--ink), -0.0120em 0.1420em 0 var(--ink),
+    -0.0448em 0.1408em 0 var(--ink), -0.0748em 0.1408em 0 var(--ink), -0.0148em 0.1508em 0 var(--ink),
+    -0.0476em 0.1496em 0 var(--ink), -0.0776em 0.1496em 0 var(--ink), -0.0176em 0.1596em 0 var(--ink),
+    -0.0504em 0.1584em 0 var(--ink), -0.0804em 0.1584em 0 var(--ink), -0.0204em 0.1684em 0 var(--ink),
+    -0.0532em 0.1672em 0 var(--ink), -0.0832em 0.1672em 0 var(--ink), -0.0232em 0.1772em 0 var(--ink),
+    -0.0560em 0.1760em 0 var(--ink), -0.0860em 0.1760em 0 var(--ink), -0.0260em 0.1860em 0 var(--ink),
+    -0.0588em 0.1848em 0 var(--ink), -0.0888em 0.1848em 0 var(--ink), -0.0288em 0.1948em 0 var(--ink),
+    -0.0616em 0.1936em 0 var(--ink), -0.0916em 0.1936em 0 var(--ink), -0.0316em 0.2036em 0 var(--ink);
+}
+
+/* Difference-blend thin cursor outline ring */
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--ring);
+  height: var(--ring);
+  margin-left: calc(var(--ring) * -0.5);
+  margin-top: calc(var(--ring) * -0.5);
+  border: 1.5px solid #ffffff;
+  border-radius: 9999px;
+  mix-blend-mode: difference;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  will-change: transform, opacity;
+}
+
+/* Editorial form inputs on ultra-light nude paper */
+.studio-input {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid rgba(39, 40, 106, 0.2);
+  color: var(--ink);
+  transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.studio-input:hover {
+  border-color: rgba(39, 40, 106, 0.44);
+}
+
+.studio-input:focus {
+  outline: none;
+  border-color: var(--ink);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(213, 215, 248, 0.8);
+}
+
+/* Primary Royal Indigo Ink Button (#27286A) */
+.btn-ink {
+  background-color: var(--ink);
+  color: var(--sand);
+  border: 1.5px solid var(--ink);
+  box-shadow: 0 8px 24px -10px rgba(39, 40, 106, 0.48);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-ink:hover {
+  background-color: var(--ink-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -10px rgba(39, 40, 106, 0.62);
+}
+
+.btn-ink:active {
+  transform: translateY(0);
+}
+
+/* Secondary Engraved Outline Button */
+.btn-sand-outline {
+  background-color: rgba(251, 247, 244, 0.85);
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-sand-outline:hover {
+  background-color: var(--aqua);
+  transform: translateY(-1px);
+}
+
+/* Marquee animation */
+@keyframes studio-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.animate-studio-marquee {
+  animation: studio-marquee 34s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-studio-marquee {
+    animation: none;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sand);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(39, 40, 106, 0.28);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(39, 40, 106, 0.52);
+}
